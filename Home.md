@@ -7,3 +7,5 @@ Welcome to the Refugio wiki!
 [P3_seg y ret.pdf](https://github.com/user-attachments/files/35401112/P3_seg.y.ret.pdf)
 
 [Pruebas.pdf](https://github.com/user-attachments/files/35401213/Pruebas.pdf)
+
+[psp refugio.pdf](https://github.com/user-attachments/files/35401295/psp.refugio.pdf)
